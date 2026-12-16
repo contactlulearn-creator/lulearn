@@ -35,6 +35,6 @@ Every new project proposal should explain:
 
 ## Project Completion
 
-A project should have documented objectives, completed deliverables, appropriate testing and a record of its final status.
+A project should have documented objectives, completed deliverables, appropriate testing and a record of its final status uploaded.
 
 **LULEARN — THE WORLD, EXPLAINED.**
