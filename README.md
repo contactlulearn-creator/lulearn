@@ -1,6 +1,6 @@
-# LULEARN – THE WORLD, EXPLAINED.
+# LULEARN — THE WORLD, EXPLAINED.
 
-Discover. Learn. Understand.
+**Discover. Learn. Understand.**
 
 Welcome to the official GitHub repository of LULEARN, a global educational media and digital innovation brand.
 
@@ -17,6 +17,20 @@ To make knowledge accessible through clear, engaging and well-researched educati
 - Geography and Our Connected World
 - Educational Websites, Applications and Digital Resources
 
+## Repository Structure
+
+| Directory or File | Purpose |
+|---|---|
+| `docs/` | Project documentation and technical guides |
+| `research/` | Research materials and evidence |
+| `products/` | eBooks, courses, journals and resources |
+| `apps/` | Digital applications and software |
+| `content/` | Documentaries, Shorts and articles |
+| `brand/` | Brand identity and guidelines |
+| `projects/` | Project planning and tracking |
+| `templates/` | Reusable project templates |
+| `CONTRIBUTING.md` | Contribution and development standards |
+
 ## Our Vision
 
 To build a global educational platform that helps people understand the world and solve meaningful problems through knowledge and technology.
@@ -25,8 +39,4 @@ To build a global educational platform that helps people understand the world an
 
 YouTube: https://youtube.com/@LULEARNMedia
 
-## Brand Identity
-
-LULEARN — THE WORLD, EXPLAINED.
-
-© LULEARN. All rights reserved to the respective content owners.
+**LULEARN — THE WORLD, EXPLAINED.**
